@@ -1,24 +1,346 @@
-# 💫 About Me:
-👨‍💻 CSE Engineer | 🔐 Cybersecurity | 🌐 IoT | ⛓️ Blockchain | Always Building
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:111827,100:00F7FF&text=VISMAY%20MESTHA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineer%20%7C%20Cybersecurity%20%7C%20IoT%20%7C%20Blockchain&descSize=17&descAlignY=60"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vismay-mestha-a9a210300?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+Ideas+Into+Projects;Exploring+Cybersecurity;IoT+%7C+Cloud+%7C+Blockchain;Learning+%7C+Experimenting+%7C+Building;Always+Curious.+Always+Building." />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Windicss](https://img.shields.io/badge/windicss-48B0F1.svg?style=for-the-badge&logo=windi-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vismay&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=vismay&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vismay&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="https://komarev.com/ghpvc/?username=vismay&style=for-the-badge&label=PROFILE+VIEWS"/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vismay&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=vismay&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 💫 About Me
+
+<table>
+<tr>
+
+<td width="62%" valign="top">
+
+## 👨‍💻 Who am I?
+
+I'm **Vismay Mestha**, a Computer Science Engineering student who enjoys turning ideas into working systems.
+
+I'm interested in the intersection of **software, cybersecurity, IoT, cloud computing, blockchain and AI**. I like learning by actually building things, experimenting with different technologies, and understanding how systems work under the hood.
+
+<br>
+
+> 🚀 **Build** things that solve real problems
+> 🔐 **Explore** secure systems & cybersecurity
+> 🌐 **Experiment** with connected technologies
+> 🧠 **Learn** through hands-on projects
+> ⚡ **Improve** continuously
+
+</td>
+
+<td width="38%" valign="top">
+
+## 🛰️ Focus Areas
+
+<br>
+
+🔐 **Cybersecurity**
+`Security • Networking • Systems`
+
+🌐 **IoT**
+`Hardware • Sensors • Automation`
+
+⛓️ **Blockchain**
+`Web3 • Smart Contracts`
+
+☁️ **Cloud**
+`AWS • Azure • GCP`
+
+🤖 **AI**
+`Python • ML • Automation`
+
+💻 **Software**
+`Web • Backend • Applications`
+
+</td>
+
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-00F7FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/MINDSET-LEARNING-00F7FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/MODE-EXPLORING-00F7FF?style=for-the-badge&labelColor=050505"/>
+
+</div>
+
+---
+
+# 🛠️ Tech Stack
+
+<div align="center">
+
+### 👨‍💻 Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,js,php,dart&perline=8"/>
+
+<br><br>
+
+### 🌐 Web & Frameworks
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,vite,dotnet,wordpress&perline=7"/>
+
+<br><br>
+
+### 🔐 Cybersecurity & Systems
+
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell,docker,git,github&perline=6"/>
+
+<br><br>
+
+### ☁️ Cloud & Backend
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,supabase,mysql,mongodb&perline=7"/>
+
+<br><br>
+
+### 🌐 IoT & Hardware
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=4"/>
+
+<br><br>
+
+### ⛓️ Blockchain & Web3
+
+<img src="https://img.shields.io/badge/Blockchain-121212?style=for-the-badge&logo=bitcoin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white"/>
+
+<br><br>
+
+### 📊 Data & AI
+
+<img src="https://skillicons.dev/icons?i=pytorch&perline=4"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+</div>
+
+---
+
+# 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=vismay&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vismay&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=vismay&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=vismay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+## 🔐 Cybersecurity
+
+<img src="https://img.shields.io/badge/SECURITY_LAB-00F7FF?style=for-the-badge&labelColor=050505"/>
+
+<br><br>
+
+Security-focused projects, networking experiments, automation and exploration of secure systems.
+
+<br><br>
+
+`Cybersecurity` `Networking` `Linux` `Python`
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🌐 IoT
+
+<img src="https://img.shields.io/badge/IoT_LAB-00F7FF?style=for-the-badge&labelColor=050505"/>
+
+<br><br>
+
+Connected-device projects combining hardware, sensors, software and cloud technologies.
+
+<br><br>
+
+`Arduino` `Raspberry Pi` `Sensors` `Cloud`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## ⛓️ Blockchain
+
+<img src="https://img.shields.io/badge/WEB3_LAB-00F7FF?style=for-the-badge&labelColor=050505"/>
+
+<br><br>
+
+Exploring decentralized applications, smart contracts and blockchain-based systems.
+
+<br><br>
+
+`Blockchain` `Web3` `Smart Contracts`
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🤖 AI & Software
+
+<img src="https://img.shields.io/badge/AI_LAB-00F7FF?style=for-the-badge&labelColor=050505"/>
+
+<br><br>
+
+Building practical applications using AI, automation and modern software technologies.
+
+<br><br>
+
+`Python` `AI` `Automation` `Software`
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 🧠 Currently Learning
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center" width="160">
+
+### 🔐
+
+**Cybersecurity**
+
+</td>
+
+<td align="center" width="160">
+
+### 🌐
+
+**Networking**
+
+</td>
+
+<td align="center" width="160">
+
+### ☁️
+
+**Cloud**
+
+</td>
+
+<td align="center" width="160">
+
+### ⛓️
+
+**Blockchain**
+
+</td>
+
+<td align="center" width="160">
+
+### 🤖
+
+**AI**
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vismay&theme=tokyo-night&hide_border=true&area=true&custom_title=Vismay's%20Contribution%20Activity"/>
+
+</div>
+
+---
+
+# 🎯 Goals
+
+<div align="center">
+
+```text
+╔══════════════════════════════════════════════════════════╗
+║                     CURRENT OBJECTIVES                   ║
+╠══════════════════════════════════════════════════════════╣
+║                                                          ║
+║   🚀  Build meaningful projects                          ║
+║   🧠  Learn by experimenting                             ║
+║   🔐  Understand secure systems                          ║
+║   🌐  Build connected technologies                       ║
+║   ⛓️  Explore decentralized systems                      ║
+║   🤖  Experiment with AI                                 ║
+║   📈  Keep improving every day                           ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+# 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/vismay">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vismay-mestha-a9a210300/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+### ⚡ BUILD • BREAK • LEARN • REPEAT
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00F7FF,50:111827,100:050505&section=footer"/>
+
+</div>
